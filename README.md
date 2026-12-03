@@ -2,17 +2,17 @@
 
 Felipe Gamaliel Malibrán González
 
-## Actividades
-
 | # | Actividad | Estado |
 |---|---|---|
-| 01 | Challenge FHCP (ciclo hamiltoniano con heurísticas) | 🟡 Existe en [DiegoRIbarra/proyecto_hcp](https://github.com/DiegoRIbarra/proyecto_hcp) |
-| 02 | Crawler y dataset de anime (`csv anime`) | 🟡 Existe local, falta subir |
-| 03 | KNN con el dataset Iris | ⬜ Pendiente |
-| 04 | Árbol de decisión (EDA + clasificación Iris) | ⬜ Pendiente |
-| 05 | Perceptrón (AND, XOR, Iris) | ⬜ Pendiente |
-| 06 | Hiperparámetros (AdaBoost) | ⬜ Pendiente |
+| 01 | [Challenge FHCP](01-challenge-fhcp) (ciclo hamiltoniano con heurísticas; submódulo de [DiegoRIbarra/proyecto_hcp](https://github.com/DiegoRIbarra/proyecto_hcp)) | ✅ |
+| 02 | [Crawler y dataset de anime](02-crawler-anime) (MyAnimeList → `anime.csv`) | ✅ |
+| 03 | [k-NN desde cero](03-knn) con `make_blobs` | ✅ |
+| 04 | [Árbol de decisión](04-arbol-decision): Iris (árbol + random forest, regiones de decisión) y diabetes | ✅ |
+| 05 | Perceptrón | ⬜ Pendiente |
+| 06 | [Afinación de hiperparámetros de AdaBoost con algoritmos genéticos (DEAP)](06-hiperparametros) | ✅ |
 
 Proyecto final (columna aparte en el registro): [Proyecto-Waifu](https://github.com/DiegoRIbarra/Proyecto-Waifu).
 
-Leyenda: ✅ subida · 🟡 existe, falta integrarla · ⬜ pendiente
+Leyenda: ✅ subida · ⬜ pendiente
+
+Para clonar con el submódulo: `git clone --recurse-submodules <url>`
